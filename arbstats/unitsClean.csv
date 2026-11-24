@@ -2889,12 +2889,12 @@ us_destroyer_somers_davis;USS Davis;craft_2022_springLT;21000;9.09;2780;12.0;1.4
 uk_destroyer_battle_cadiz;HMS Cadiz;battlepass_season7LT;18000;7.87;2526;10.47;1.42;3;11;11;britain;destroyer;ship
 uk_battlecruiser_hood;HMS Hood;1050000SL;350000;237.40666666666667;41824;6.0;2.26;6;20;20;britain;cruiser;ship
 germ_battleship_bayern;SMS Bayern;780000SL;260000;225.40666666666667;41824;6.0;2.14;6;18;18;germany;cruiser;ship
-ussr_battlecruiser_kronshtadt;Kronshtadt;780000SL;260000;224.6833333333333;41824;6.0;2.14;6;19;19;ussr;cruiser;ship
+ussr_battlecruiser_kronshtadt;Kronshtadt;780000SL;260000;223.66666666666666;41824;6.0;2.14;6;19;19;ussr;cruiser;ship
 it_destroyer_fletcher_geniere;Geniere;1150GE;13000;2.4899999999999998;1877;7.6;1.3;2;11;11;italy;destroyer;ship
 us_destroyer_gearing;USS Gearing;55000SL;18000;22.493333333333336;4967;5.23;1.42;3;12;12;usa;destroyer;ship
 jp_battlecruiser_haruna;IJN Haruna;summer_2022LT;180000;211.75;39923;6.0;2.02;5;19;19;japan;cruiser;ship
 us_battlecruiser_alaska_class;USS Alaska;660000SL;220000;218.6833333333333;41824;6.0;2.08;6;19;19;usa;cruiser;ship
-ussr_cruiser_mikhail_kutuzov;Mikhail Kutuzov;230000SL;36000;175.59;15117;6.0;1.78;4;15;15;ussr;cruiser;ship
+ussr_cruiser_mikhail_kutuzov;Mikhail Kutuzov;230000SL;36000;175.22333333333333;15117;6.0;1.78;4;15;15;ussr;cruiser;ship
 germ_cruiser_elbing;SMS Elbing;70000SL;21000;30.12;6859;6.0;1.48;3;11;11;germany;cruiser;ship
 jp_destroyer_hatsuharu;IJN Hatsuharu;16000SL;9000;2.1366666666666667;2435;2.42;1.18;2;10;10;japan;destroyer;ship
 ussr_destroyer_pr56_blagorodny;Blagorodnyy;2980GE;33000;16.87;2295;12.0;1.6;3;13;13;ussr;destroyer;ship
@@ -2909,7 +2909,7 @@ ussr_destroyer_7_besposhchadny;Besposhchadny;5000SL;5300;0.3433333333333333;1285
 uk_destroyer_daring_class_diana;HMS Diana;55000SL;18000;22.493333333333336;4967;5.23;1.42;3;12;12;britain;destroyer;ship
 it_destroyer_vifor_class_aquila;RN Aquila;700SL;2900;0.13;445;0.58;1.0;1;7;7;italy;destroyer;ship
 it_cruiser_garibaldi_class_abruzzi;RN Duca degli Abruzzi;280000SL;90000;182.17333333333332;16317;6.0;1.84;5;14;14;italy;cruiser;ship
-us_cruiser_des_moines_class_newport_news;USS Newport News;winter_2023LT;145000;194.19333333333336;16337;6.0;1.96;5;17;17;usa;cruiser;ship
+us_cruiser_des_moines_class_newport_news;USS Newport News;winter_2023LT;145000;193.79666666666665;16337;6.0;1.96;5;17;17;usa;cruiser;ship
 germ_destroyer_class1936c_z47;Z47;1750GE;25000;12.37;2371;12.0;1.54;3;12;12;germany;destroyer;ship
 ussr_destroyer_7_ryany;Ryany;700GE;7000;0.3466666666666667;869;3.4;1.12;2;10;10;ussr;destroyer;ship
 ussr_destroyer_regele_ferdinand_class_letuchiy;Letuchiy;2100SL;4000;0.18333333333333335;885;0.88;1.0;1;9;9;ussr;destroyer;ship
@@ -2998,7 +2998,7 @@ fr_battleship_strasbourg;Strasbourg;2025_02_shipLT;300000;230.08666666666667;406
 jp_destroyer_matsu;IJN Matsu;2100SL;4000;0.18333333333333335;871;0.86;1.0;1;8;8;japan;destroyer;ship
 it_destroyer_maestrale_class_grecale;Grecale;5000SL;5300;0.3433333333333333;1285;1.24;1.06;1;8;8;italy;destroyer;ship
 us_battleship_colorado_class_colorado;USS Colorado;1050000SL;350000;236.6833333333333;41824;6.0;2.26;6;20;20;usa;cruiser;ship
-ussr_battleship_pr23_sovetskij_soyuz;Sovetsky Soyuz;1150000SL;400000;245.0666666666667;46672;6.0;2.32;7;23;23;ussr;cruiser;ship
+ussr_battleship_pr23_sovetskij_soyuz;Sovetsky Soyuz;1150000SL;400000;243.92999999999998;46672;6.0;2.32;7;23;23;ussr;cruiser;ship
 us_battleship_iowa_class_iowa;USS Iowa;1190000SL;410000;251.0666666666667;46672;6.0;2.38;7;23;23;usa;cruiser;ship
 germ_battleship_gneisenau_380mm;Gneisenau;9090GL;350000;170.98666666666668;18505;12.0;2.26;6;20;20;germany;cruiser;ship
 germ_battleship_bismarck;Bismarck;1150000SL;400000;245.0666666666667;46672;6.0;2.32;7;22;22;germany;cruiser;ship
@@ -3019,12 +3019,12 @@ jp_battleship_nagato;IJN Nagato;9090GL;350000;170.98666666666668;18505;12.0;2.26
 jp_battlecruiser_hiei;IJN Hiei;540000SL;180000;211.92333333333332;38763;6.0;2.02;5;17;17;japan;cruiser;ship
 it_cruiser_cadorna_class_cadorna;RN Luigi Cadorna;battlepass_season21LT;21000;9.09;2490;12.0;1.48;3;13;13;italy;cruiser;ship
 us_cruiser_oregon_class;USS Oregon City;440000SL;145000;193.88;16337;6.0;1.96;5;16;16;usa;cruiser;ship
-ussr_destroyer_pr48k_erevan;Erevan;55000SL;18000;22.493333333333336;4967;5.39;1.42;3;12;12;ussr;destroyer;ship
+ussr_destroyer_pr48k_erevan;Erevan;55000SL;18000;16.493333333333332;4967;5.39;1.42;3;12;12;ussr;destroyer;ship
 jp_battleship_musashi;IJN Musashi;1150000SL;400000;245.0666666666667;46672;6.0;2.32;7;23;23;japan;cruiser;ship
 fr_battleship_richelieu_class_clemenceau;Clemenceau;1150000SL;400000;245.96333333333334;46672;6.0;2.32;7;22;22;france;cruiser;ship
 it_battleship_littorio_class_littorio;RN Italia;1190000SL;410000;251.0666666666667;46672;6.0;2.38;7;22;22;italy;cruiser;ship
 uk_battleship_centurion;HMS Centurion;540000SL;180000;212.24666666666667;38763;6.0;2.02;5;17;17;britain;cruiser;ship
-ussr_battlecruiser_stalingrad;Stalingrad;900000SL;300000;233.96333333333334;46672;6.0;2.2;6;20;20;ussr;cruiser;ship
+ussr_battlecruiser_stalingrad;Stalingrad;900000SL;300000;232.82666666666668;46672;6.0;2.2;6;20;20;ussr;cruiser;ship
 us_battleship_south_dakota;USS South Dakota;1150000SL;400000;245.0666666666667;46672;6.0;2.32;7;22;22;usa;cruiser;ship
 uk_battleship_prince_of_wales;HMS Prince of Wales;1050000SL;350000;239.0666666666667;46672;6.0;2.26;6;21;21;britain;cruiser;ship
 fr_cruiser_suffren_class_suffren;Suffren;185000SL;59000;169.47666666666666;14882;6.0;1.72;4;13;13;france;cruiser;ship
@@ -3054,17 +3054,18 @@ ussr_battleship_oktyabrskaya_revolutsiya;Oktyabrskaya Revolutsiya;2026_08_shipLT
 us_destroyer_mahan_class;USS Mahan;8700SL;7000;1.1533333333333333;1762;1.86;1.12;2;10;10;usa;destroyer;ship
 it_battleship_giulio_cesare;RN Giulio Cesare;8560GL;220000;157.95666666666668;19481;12.0;2.08;6;19;19;italy;cruiser;ship
 fr_cruiser_algerie_class;Algerie;340000SL;110000;188.21;17127;6.0;1.9;5;15;15;france;cruiser;ship
-uk_battleship_lion_class;HMS Lion;1190000SL;410000;251.0666666666667;46672;6.0;2.38;7;23;23;britain;cruiser;ship
+uk_battleship_lion_class;HMS Lion;1190000SL;410000;249.92999999999998;46672;6.0;2.38;7;23;23;britain;cruiser;ship
 uk_battleship_duke_of_york;HMS Duke of York;8730GL;260000;163.47;21587;12.0;2.14;6;21;21;britain;cruiser;ship
 ussr_destroyer_vifor_class_lyogkiy;Lyogkiy;400GE;4000;0.10666666666666667;445;1.81;1.0;1;7;7;ussr;destroyer;ship
-germ_battleship_pr_h39;H-39;1190000SL;410000;251.00666666666666;46672;6.0;2.38;7;23;23;germany;cruiser;ship
+germ_battleship_pr_h39;H-39;1190000SL;410000;249.87;46672;6.0;2.38;7;23;23;germany;cruiser;ship
 ussr_battleship_imperator_nikolai_pervyi;Nikolay Perviy;440000SL;145000;205.87333333333333;38763;6.0;1.96;5;17;17;ussr;cruiser;ship
-it_destroyer_audace;Audace;230000SL;73000;36.12;10643;6.0;1.78;4;13;13;italy;destroyer;ship
+it_destroyer_audace;Audace;230000SL;73000;96.12;10643;6.0;1.78;4;13;13;italy;destroyer;ship
 fr_destroyer_le_hardi_class_le_hardi;Le Hardi;87000SL;25000;36.12;6366;6.0;1.54;3;12;12;france;destroyer;ship
 us_erie_class;Erie;31000SL;13000;7.72;3774;3.8;1.3;2;10;10;usa;destroyer;ship
 jp_cruiser_takao;IJN Takao;280000SL;90000;181.77666666666667;16122;6.0;1.84;5;15;15;japan;cruiser;ship
 uk_cruiser_danae_class;HMS Danae;55000SL;18000;28.493333333333336;6979;6.0;1.42;3;11;11;britain;cruiser;ship
-germ_sub_type_7;Type VII;1450GL;18000;7.87;2483;9.12;1.42;2;8;8;germany;destroyer;ship
+us_sub_tang;Type Tang;700GE;7000;0.3466666666666667;869;3.4;1.12;2;8;8;usa;destroyer;ship
+germ_sub_type_21;Type XXI;700GE;7000;0.3466666666666667;869;3.4;1.12;2;8;8;germany;destroyer;ship
 ussr_1124_art;Pr.1124 early;22000SL;11000;1.4000000000000001;1346;0.84;1.24;2;4;4;ussr;gun_boat;fast_ship
 ussr_1124_rct;Pr.1124 MLRS;1150GL;14000;14.79;3878;3.4;1.3;2;3;3;ussr;gun_boat;fast_ship
 ussr_1124_ack;Pr.1124 late;47000SL;18000;3.7133333333333334;1712;1.12;1.36;3;4;4;ussr;gun_boat;fast_ship
@@ -3123,7 +3124,7 @@ ussr_g5_mtb;G-5;0SL;null;0.12;147;0.17;1.0;1;0;0;ussr;torpedo_boat;fast_ship
 ussr_g5_mtb_shvak;G-5 (ShVAK);250GE;2900;0.09000000000000001;111;0.37;0.75;1;0;0;ussr;torpedo_boat;fast_ship
 ussr_mbk_161_1944;MBK-161 late;360000SL;120000;54.120000000000005;5705;2.01;1.78;4;8;8;ussr;gun_boat;fast_ship
 ussr_mpk_122a;MPK pr.122A;16000SL;9200;0.7066666666666667;1176;0.56;1.18;2;4;4;ussr;submarine_chaser;fast_ship
-ussr_skr_pr159;SKR-1;860000SL;320000;201.72;18396;4.45;2.02;5;10;10;ussr;torpedo_gun_boat;fast_ship
+ussr_skr_pr159;SKR-1;860000SL;320000;201.26999999999998;18396;4.45;2.02;5;10;10;ussr;torpedo_gun_boat;fast_ship
 ussr_mo_4;MO-4;700SL;2900;0.12;193;0.18;1.0;1;0;0;ussr;gun_boat;fast_ship
 ussr_od_200;OD-200;6300SL;5900;0.18333333333333335;560;0.37;1.06;1;2;2;ussr;gun_boat;fast_ship
 ussr_pr_123k;Pr.123K;76000SL;26000;5.3566666666666665;1816;1.43;1.42;2;3;3;ussr;torpedo_boat;fast_ship
@@ -3150,7 +3151,7 @@ uk_fairmile_d_5001_5029;Fairmile D (5001);1300GE;18000;4.1866666666666665;1945;3
 germ_escort_typem1943;M-802;3850GE;75000;27.09;3708;3.74;1.66;4;10;10;germany;submarine_chaser;fast_ship
 ussr_ya_5m;Ya-5M;400GL;4000;0.09999999999999999;282;0.56;1.0;1;1;1;ussr;gun_boat;fast_ship
 uk_mtb_2series;MTB-1(2);250GE;2900;0.09000000000000001;95;0.36;0.75;1;0;0;britain;torpedo_boat;fast_ship
-ussr_skr_pr35;SKR-7;700000SL;520000;189.28666666666666;17569;4.18;1.9;5;10;10;ussr;torpedo_gun_boat;fast_ship
+ussr_skr_pr35;SKR-7;700000SL;520000;188.86;17569;4.18;1.9;5;10;10;ussr;torpedo_gun_boat;fast_ship
 ussr_skr_groza_1943;Groza;250000SL;75000;162.61333333333332;13188;4.53;1.66;4;6;6;ussr;torpedo_gun_boat;fast_ship
 ussr_mpk_122bis;MPK Pr.122bis;craft_2019_springLT;11000;2.7866666666666666;2005;1.86;1.24;2;4;4;ussr;submarine_chaser;fast_ship
 jp_kusen_tei_13_1944;Type K-8 No.13 late;47000SL;18000;3.7133333333333334;2034;0.98;1.36;3;4;4;japan;submarine_chaser;fast_ship
@@ -3168,8 +3169,8 @@ jp_t51b;Type T-51b;115000SL;36000;7.72;2053;1.6;1.48;3;4;4;japan;torpedo_boat;fa
 jp_pg02;PG 02;3850GE;75000;21.37;2241;3.55;1.66;4;7;7;japan;gun_boat;fast_ship
 jp_t14_class_mod01;Type T-14 (mod. 1);250GE;2900;0.09000000000000001;79;0.35;0.75;1;0;0;japan;torpedo_boat;fast_ship
 jp_type_11_pt_15;PT-15;250000SL;75000;36.12;4500;2.07;1.66;4;7;7;japan;torpedo_boat;fast_ship
-jp_escort_chikugo_class;Chikugo;360000SL;120000;176.29999999999998;16278;5.07;1.78;4;7;7;japan;torpedo_gun_boat;fast_ship
-jp_destroyer_isuzu;Isuzu;780000SL;280000;195.45333333333335;18267;4.73;1.96;5;8;8;japan;torpedo_gun_boat;fast_ship
+jp_escort_chikugo_class;Chikugo;360000SL;120000;175.90333333333334;16278;5.07;1.78;4;7;7;japan;torpedo_gun_boat;fast_ship
+jp_destroyer_isuzu;Isuzu;780000SL;280000;195.00666666666666;18267;4.73;1.96;5;8;8;japan;torpedo_gun_boat;fast_ship
 uk_frigate_river;HMS Spey;summer_2019LT;75000;45.09;6701;9.06;1.66;4;7;7;britain;torpedo_gun_boat;fast_ship
 us_pc_466_carmi;Carmi (PC-466);1150GE;14000;3.34;1971;2.1;1.3;2;4;4;usa;submarine_chaser;fast_ship
 jp_escort_hiburi_class_syonan;Syonan;640000SL;220000;182.99666666666667;17462;5.24;1.84;5;7;7;japan;torpedo_gun_boat;fast_ship
@@ -3178,8 +3179,8 @@ uk_71ft_mgb;MGB-75;1000GE;11000;0.7799999999999999;683;1.69;1.24;2;3;4;britain;g
 uk_71ft_mtb460;MTB-460;47000SL;18000;3.266666666666667;1579;1.26;1.36;3;4;4;britain;torpedo_boat;fast_ship
 jp_karotei_type4;Type 4 (mod. 4);850GE;9200;0.53;936;1.52;1.18;2;2;2;japan;gun_boat;fast_ship
 ussr_mbk_161_1943;MBK-161 early;craft_2019_autumnLT;18000;2.4499999999999997;1111;2.24;1.36;3;7;7;ussr;gun_boat;fast_ship
-jp_escort_ikazuchi_class;Ikazuchi;360000SL;120000;176.29999999999998;16278;5.07;1.78;4;7;7;japan;torpedo_gun_boat;fast_ship
-germ_frigate_koln;Köln;860000SL;320000;201.36666666666667;18396;4.45;2.02;5;11;11;germany;torpedo_gun_boat;fast_ship
+jp_escort_ikazuchi_class;Ikazuchi;360000SL;120000;175.90333333333334;16278;5.07;1.78;4;7;7;japan;torpedo_gun_boat;fast_ship
+germ_frigate_koln;Köln;860000SL;320000;200.91666666666666;18396;4.45;2.02;5;11;11;germany;torpedo_gun_boat;fast_ship
 uk_sgb_309;SGB Grey Goose;craft_2020_springLT;36000;4.903333333333333;1062;2.73;1.48;3;6;6;britain;gun_boat;fast_ship
 it_mas_classe500_3;MAS 555;700SL;2900;0.12;147;0.17;1.0;1;0;0;italy;torpedo_boat;fast_ship
 it_ms15_1a;MS-15;16000SL;9200;0.59;847;0.68;1.18;2;1;1;italy;torpedo_boat;fast_ship
@@ -3197,7 +3198,7 @@ ussr_g5_rct;TKA-412;400GL;4000;0.09999999999999999;211;0.52;1.0;1;2;2;ussr;gun_b
 it_p494_saetta;Saetta P-494;780000SL;280000;90.12;8045;2.27;1.96;5;11;11;italy;gun_boat;fast_ship
 it_p493_freccia;Freccia P-493;summer_2020LT;89000;31.59;3235;3.59;1.72;4;11;11;italy;torpedo_boat;fast_ship
 ussr_pr_206_race;Pr. 206;700000SL;250000;84.12;7831;2.24;1.9;5;10;10;ussr;gun_boat;fast_ship
-ussr_skr_pr50_jenot;Yenot;640000SL;220000;182.5;16358;4.12;1.84;5;9;9;ussr;torpedo_gun_boat;fast_ship
+ussr_skr_pr50_jenot;Yenot;640000SL;220000;182.1;16358;4.12;1.84;5;9;9;ussr;torpedo_gun_boat;fast_ship
 uk_corvette_peacock;HMS Peacock;780000SL;280000;54.120000000000005;10890;2.31;1.96;5;10;10;britain;submarine_chaser;fast_ship
 it_mas_classe500_3_1944;MAS 561;0SL;null;null;null;0.1;1.0;1;0;0;italy;torpedo_boat;fast_ship
 jp_escort_akebono_class;Akebono;2980GE;61000;31.59;5306;8.32;1.6;4;7;7;japan;torpedo_gun_boat;fast_ship
@@ -3207,28 +3208,28 @@ uk_dark_class_mtb_td;Dark Aggressor TD;msi_notebookLT;18000;3.266666666666667;15
 jp_kusen_tei_13_1942;Type K-8 No.13;winter_2021LT;7900;0.26;581;0.93;1.12;2;4;4;japan;submarine_chaser;fast_ship
 ussr_mpk_pr12412;MPK Pr.12412;700000SL;250000;84.12;7831;2.24;1.9;5;10;10;ussr;gun_boat;fast_ship
 ussr_skr_pr50plo_rosomacha;Rosomacha;6090GE;120000;67.59;7685;7.96;1.78;4;9;9;ussr;torpedo_gun_boat;fast_ship
-uk_frigate_whitby_blackpool;HMS Blackpool;700000SL;250000;189.17999999999998;17867;4.59;1.9;5;8;8;britain;torpedo_gun_boat;fast_ship
+uk_frigate_whitby_blackpool;HMS Blackpool;700000SL;250000;188.74333333333334;17867;4.59;1.9;5;8;8;britain;torpedo_gun_boat;fast_ship
 us_admirable_class;USS Candid;300000SL;89000;48.120000000000005;5119;1.92;1.72;4;8;8;usa;gun_boat;fast_ship
-uk_frigate_leopard;HMS Leopard;860000SL;320000;201.4;18302;4.53;2.02;5;9;9;britain;torpedo_gun_boat;fast_ship
+uk_frigate_leopard;HMS Leopard;860000SL;320000;200.95333333333335;18302;4.53;2.02;5;9;9;britain;torpedo_gun_boat;fast_ship
 germ_type143_bussard;Bussard;summer_2021LT;250000;72.12;6547;2.15;1.9;5;8;8;germany;gun_boat;fast_ship
 uk_fairmile_lcs_l_h_mk2;Fairmile H LCS(L)(2);115000SL;36000;7.72;2221;1.42;1.48;3;4;4;britain;gun_boat;fast_ship
 uk_corvette_orla;LÉ Orla;6090GE;120000;40.589999999999996;4732;4.19;1.78;4;10;10;britain;submarine_chaser;fast_ship
 it_gabbiano_class;RN Gabbiano;360000SL;120000;78.12;8754;1.97;1.78;4;8;8;italy;submarine_chaser;fast_ship
 germ_escort_typem1935;M-17;360000SL;120000;84.12;9260;2.09;1.78;4;10;10;germany;submarine_chaser;fast_ship
-us_frigate_tacoma;USS Hoquiam;700000SL;250000;189.64666666666668;18672;5.42;1.9;5;7;7;usa;torpedo_gun_boat;fast_ship
+us_frigate_tacoma;USS Hoquiam;700000SL;250000;189.19333333333336;18672;5.42;1.9;5;7;7;usa;torpedo_gun_boat;fast_ship
 us_higgins_78ft_pt658;PT-658;battlepass_season5LT;26000;4.57;1894;3.5;1.42;3;5;5;usa;torpedo_boat;fast_ship
 us_elco_80ft_pt174;PT-174;1150GE;14000;1.9400000000000002;1371;2.62;1.3;2;4;4;usa;torpedo_boat;fast_ship
 ussr_mpk_201m;MPK Pr.201M;300000SL;89000;72.12;8586;2.02;1.72;4;8;8;ussr;submarine_chaser;fast_ship
 germ_rdm242;Krischan der Große;300000SL;89000;48.120000000000005;5162;2.0;1.72;4;5;5;germany;gun_boat;fast_ship
 ussr_mpk_201k;MPK Pr.201K;winter_2022LT;120000;78.12;8754;1.97;1.78;4;8;8;ussr;submarine_chaser;fast_ship
 uk_higgins_78ft_mtb422;MTB-422;battlepass_season6LT;18000;2.4499999999999997;1041;2.67;1.36;3;4;4;britain;torpedo_boat;fast_ship
-it_albatros_class_f543;Albatros;700000SL;250000;189.1;17867;4.59;1.9;5;9;9;italy;torpedo_gun_boat;fast_ship
+it_albatros_class_f543;Albatros;700000SL;250000;188.66333333333333;17867;4.59;1.9;5;9;9;italy;torpedo_gun_boat;fast_ship
 us_pgm_59_class;Kim Qui;180000SL;48000;14.85;2681;1.49;1.54;3;7;7;usa;gun_boat;fast_ship
-germ_skr_pr50_karl_marx;Karl Marx;640000SL;460000;182.5;16358;4.12;1.84;4;9;9;germany;torpedo_gun_boat;fast_ship
+germ_skr_pr50_karl_marx;Karl Marx;640000SL;460000;182.1;16358;4.12;1.84;4;9;9;germany;torpedo_gun_boat;fast_ship
 ussr_mpk_pr12412p;MPK Pr.12412P;6090GE;120000;36.089999999999996;3364;4.19;1.78;4;10;10;ussr;gun_boat;fast_ship
 uk_hdml_ml1383;ML 1383;6300SL;5900;0.18333333333333335;560;0.37;1.06;1;2;2;britain;gun_boat;fast_ship
 us_ashville_class_douglas;USS Douglas;6090GE;120000;36.089999999999996;3251;4.11;1.78;4;9;9;usa;gun_boat;fast_ship
-jp_destroyer_ayanami;JDS Ayanami (DD-103);860000SL;320000;201.47;18302;4.53;2.02;5;10;10;japan;torpedo_gun_boat;fast_ship
+jp_destroyer_ayanami;JDS Ayanami (DD-103);860000SL;320000;201.02666666666667;18302;4.53;2.02;5;10;10;japan;torpedo_gun_boat;fast_ship
 jp_t51a;Type T-51a;battlepass_season8LT;48000;9.736666666666666;1350;3.54;1.54;3;4;4;japan;torpedo_boat;fast_ship
 germ_km5;KM-5;400GE;4000;0.09999999999999999;158;0.52;1.0;1;2;2;germany;torpedo_boat;fast_ship
 uk_attack_class_arrow;HMAS Arrow;250000SL;75000;36.12;4449;1.85;1.66;4;5;5;britain;gun_boat;fast_ship
@@ -3236,12 +3237,12 @@ us_cyclone_class_cyclone;USS Cyclone;700000SL;250000;72.12;6547;2.15;1.9;5;7;7;u
 germ_type152_hugin;Hugin;780000SL;280000;84.12;7239;2.12;1.96;5;10;9;germany;torpedo_boat;fast_ship
 it_gabbiano_class_c16;Folaga;3850GE;75000;27.09;3625;3.53;1.66;4;8;8;italy;submarine_chaser;fast_ship
 us_lcm_zippo;LCM(6) Zippo;battlepass_season9LT;26000;12.37;3018;3.5;1.42;3;4;4;usa;gun_boat;fast_ship
-ussr_mpk_pr1331m;MPK Pr.1331M;780000SL;280000;195.29999999999998;17880;4.39;1.96;5;9;9;ussr;torpedo_gun_boat;fast_ship
+ussr_mpk_pr1331m;MPK Pr.1331M;780000SL;280000;194.86666666666667;17880;4.39;1.96;5;9;9;ussr;torpedo_gun_boat;fast_ship
 us_pt812;PT-812;360000SL;120000;54.120000000000005;5569;2.02;1.78;4;7;7;usa;gun_boat;fast_ship
 germ_pr_131;V-990;115000SL;36000;7.72;2085;1.6;1.48;3;6;6;germany;torpedo_boat;fast_ship
 ussr_pr_183_egypt_bm_21;Pr.183 BM-21;battlepass_season10LT;48000;9.736666666666666;1399;3.02;1.54;3;6;6;ussr;gun_boat;fast_ship
 uk_frigate_whitby;HMS Whitby;6090GE;120000;72.09;7765;8.59;1.78;4;8;8;britain;torpedo_gun_boat;fast_ship
-uk_destroyer_restigouche_class_terranova;HMCS Terra Nova;780000SL;280000;195.10666666666668;17880;4.39;1.96;5;9;9;britain;torpedo_gun_boat;fast_ship
+uk_destroyer_restigouche_class_terranova;HMCS Terra Nova;780000SL;280000;194.67;17880;4.39;1.96;5;9;9;britain;torpedo_gun_boat;fast_ship
 ussr_mpk_204;MPK Pr.204;360000SL;120000;90.12;9260;2.09;1.78;4;8;8;ussr;submarine_chaser;fast_ship
 germ_type153_pfeil;Pfeil;860000SL;320000;102.12;8476;2.15;2.02;5;10;10;germany;torpedo_boat;fast_ship
 germ_s_700_s_701;S-701;battlepass_season11LT;26000;4.57;1762;3.42;1.42;3;5;5;germany;torpedo_boat;fast_ship
@@ -3250,14 +3251,14 @@ jp_type7_pt808;PT-808;230000SL;61000;24.12;3481;1.9;1.6;3;7;7;japan;torpedo_boat
 germ_minelayer_drache;Drache;360000SL;120000;78.12;8754;1.97;1.78;4;8;8;germany;submarine_chaser;fast_ship
 uk_gay_class_archer;HMS Gay Archer;battlepass_season13LT;18000;2.2666666666666666;807;2.53;1.36;3;4;4;britain;torpedo_boat;fast_ship
 jp_yuri_class_asagao;Asagao (YTE-01);700000SL;250000;72.12;6547;2.15;1.9;5;8;8;japan;gun_boat;fast_ship
-us_frigate_dealey;USS Dealey;780000SL;280000;195.74666666666667;18267;4.73;1.96;5;8;8;usa;torpedo_gun_boat;fast_ship
+us_frigate_dealey;USS Dealey;780000SL;280000;195.29999999999998;18267;4.73;1.96;5;8;8;usa;torpedo_gun_boat;fast_ship
 us_flagstaff_pgh1;USS Flagstaff;battlepass_season15LT;75000;20.136666666666667;2150;3.61;1.66;3;4;4;usa;gun_boat;fast_ship
 germ_kondor2_class;Bernau;640000SL;220000;102.12;9408;2.04;1.84;4;7;7;germany;submarine_chaser;fast_ship
 it_alano_9851;Alano;640000SL;220000;66.12;6126;2.08;1.84;5;8;8;italy;gun_boat;fast_ship
 ussr_mpk_pr11451;MPK Pr.11451;780000SL;280000;90.12;8045;2.27;1.96;5;11;11;ussr;gun_boat;fast_ship
-us_frigate_buckley_class_coolbaugh;USS Coolbaugh;780000SL;280000;195.24333333333334;17880;4.39;1.96;5;9;9;usa;torpedo_gun_boat;fast_ship
+us_frigate_buckley_class_coolbaugh;USS Coolbaugh;780000SL;280000;194.80666666666664;17880;4.39;1.96;5;9;9;usa;torpedo_gun_boat;fast_ship
 fr_vlt2;VLT-2;4880GE;89000;27.09;2681;4.17;1.72;4;7;7;france;torpedo_boat;fast_ship
-it_albatros_class_f544;Alcione;2024_07_shipLT;250000;188.89333333333332;17457;4.25;1.9;5;9;9;italy;torpedo_gun_boat;fast_ship
+it_albatros_class_f544;Alcione;2024_07_shipLT;250000;188.46666666666667;17457;4.25;1.9;5;9;9;italy;torpedo_gun_boat;fast_ship
 fr_vlt1;VLT-1;300000SL;89000;48.120000000000005;5362;2.08;1.72;4;7;7;france;torpedo_boat;fast_ship
 fr_mtb96_vosper;MTB-96;10000SL;7900;0.3;634;0.51;1.12;2;3;3;france;torpedo_boat;fast_ship
 fr_lcg_m_l9059;L9059;76000SL;26000;5.3566666666666665;1873;1.25;1.42;3;4;4;france;gun_boat;fast_ship
@@ -3271,7 +3272,7 @@ fr_vtb13;VTB-13;2100SL;4000;0.13;392;0.26;1.0;1;1;1;france;gun_boat;fast_ship
 jp_type1_pt2;PT-802;32000SL;14000;2.1366666666666667;1395;1.05;1.3;2;3;3;japan;torpedo_boat;fast_ship
 fr_p730_combattante;La Combattante;700000SL;250000;78.12;7620;2.19;1.9;5;8;8;france;gun_boat;fast_ship
 fr_arras_class_arras;Arras;115000SL;36000;10.493333333333334;3046;1.27;1.48;3;7;7;france;submarine_chaser;fast_ship
-fr_frigate_croix_de_lorraine_class_la_surprise;La Surprise;250000SL;75000;162.74666666666667;13188;4.53;1.66;4;7;7;france;torpedo_gun_boat;fast_ship
+fr_frigate_croix_de_lorraine_class_la_surprise;La Surprise;250000SL;75000;162.42666666666665;13188;4.53;1.66;4;7;7;france;torpedo_gun_boat;fast_ship
 uk_fremantle_class;HMAS Fremantle;300000SL;89000;48.120000000000005;5164;1.95;1.72;4;6;6;britain;gun_boat;fast_ship
 it_mas441;MAS 441;32000SL;14000;2.5833333333333335;1645;1.04;1.3;2;4;4;italy;gun_boat;fast_ship
 ussr_pr253l;Pr.253L;16000SL;9200;0.7066666666666667;1054;0.66;1.18;2;2;2;ussr;gun_boat;fast_ship
@@ -3290,16 +3291,16 @@ jp_escort_hiburi_class_shisaka;Shisaka;2025_07_shipLT;220000;182.99666666666667;
 fr_marne_class_aisne;Aisne;1750GE;48000;22.59;3929;7.57;1.54;3;6;6;france;torpedo_gun_boat;fast_ship
 fr_adroit_class;L'Intrépide;76000SL;26000;5.3566666666666665;1826;1.46;1.42;3;5;5;france;torpedo_boat;fast_ship
 it_mc492_baleno;Baleno MC-492;360000SL;120000;54.120000000000005;5614;2.31;1.78;4;8;8;italy;torpedo_boat;fast_ship
-ussr_mpk_pr_1124;MPK-33;860000SL;320000;201.51666666666665;18301;4.33;2.02;5;11;11;ussr;torpedo_gun_boat;fast_ship
-fr_frigate_corse_class_brestois;Le Brestois;860000SL;320000;201.41333333333333;18396;4.45;2.02;5;9;9;france;torpedo_gun_boat;fast_ship
+ussr_mpk_pr_1124;MPK-33;860000SL;320000;201.07000000000002;18301;4.33;2.02;5;11;11;ussr;torpedo_gun_boat;fast_ship
+fr_frigate_corse_class_brestois;Le Brestois;860000SL;320000;200.96333333333334;18396;4.45;2.02;5;9;9;france;torpedo_gun_boat;fast_ship
 jp_pc301_kari_class;Kari;180000SL;48000;24.12;3868;1.41;1.54;3;6;6;japan;submarine_chaser;fast_ship
 us_huckins_78ft_pt262;PT-262;850GE;9200;0.41;445;1.33;1.18;2;4;4;usa;torpedo_boat;fast_ship
 us_pgm_9_class;PGM-9;300000SL;89000;48.120000000000005;5119;1.92;1.72;4;7;7;usa;gun_boat;fast_ship
 fr_elan_class_commandant_domine;Commandant Dominé;230000SL;61000;18.12;10713;4.16;1.6;4;7;7;france;torpedo_gun_boat;fast_ship
 ussr_pr_205pe_k225;AK-225;2025_12_shipLT;250000;84.12;7831;2.24;1.9;5;10;10;ussr;gun_boat;fast_ship
 fr_frigate_corse_class_corse;Le Corse;6090GE;120000;67.59;7685;7.96;1.78;4;9;9;france;torpedo_gun_boat;fast_ship
-germ_pr1331;Parchim;700000SL;250000;189.08333333333334;17457;4.25;1.9;5;9;9;germany;torpedo_gun_boat;fast_ship
-it_cassiopea_p401;Cassiopea;700000SL;250000;189.19000000000003;17867;4.59;1.9;5;8;8;italy;torpedo_gun_boat;fast_ship
+germ_pr1331;Parchim;700000SL;250000;188.66;17457;4.25;1.9;5;9;9;germany;torpedo_gun_boat;fast_ship
+it_cassiopea_p401;Cassiopea;700000SL;250000;188.75666666666666;17867;4.59;1.9;5;8;8;italy;torpedo_gun_boat;fast_ship
 ussr_d3_tk126;TK-126;700SL;2900;0.12;159;0.17;1.0;1;1;1;ussr;torpedo_boat;fast_ship
 uk_73ft_vosper_type1;MTB-379;10000SL;7900;0.3;634;0.51;1.12;2;3;3;britain;torpedo_boat;fast_ship
 germ_s30_s61;S-61;16000SL;9200;0.59;862;0.67;1.18;2;2;2;germany;torpedo_boat;fast_ship
@@ -3314,7 +3315,7 @@ fr_lcm_monitor;LCM(65);6300SL;5900;0.18333333333333335;560;0.37;1.06;1;2;2;franc
 germ_s_700_s_706;S-706;battlepass_season25LT;26000;3.5;951;2.93;1.42;3;5;5;germany;torpedo_boat;fast_ship
 fr_vc1;VC-1;16000SL;9200;0.7066666666666667;1054;0.66;1.18;2;2;2;france;gun_boat;fast_ship
 fr_l990_monitor;L-990;1000GE;11000;0.7799999999999999;675;1.63;1.24;2;4;4;france;gun_boat;fast_ship
-us_pce_842_class;PCE-842;2026_11_shipLT;250000;189.02666666666667;17457;4.25;1.9;4;9;9;usa;torpedo_gun_boat;fast_ship
+us_pce_842_class;PCE-842;2026_11_shipLT;250000;188.60333333333332;17457;4.25;1.9;4;6;6;usa;torpedo_gun_boat;fast_ship
 asm_val;asm_val;msi_notebookLT;260000;null;null;1.0;2.32;7;29;29;ussr;human;human
 aksu_74;aksu_74;msi_notebookLT;135000;null;null;1.0;2.08;6;25;25;ussr;human;human
 ak_12;ak_12;msi_notebookLT;400000;null;null;1.0;2.5;8;32;32;ussr;human;human
