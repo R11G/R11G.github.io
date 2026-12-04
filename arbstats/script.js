@@ -211,14 +211,7 @@ function generateTable() {
           cell.appendChild(cellInfo2);
         }
       } else if (j==9 || j==10) {
-        let br = parseInt(units[i][j]);
-        let mod = br%3;
-        br = Math.floor(br/3) * 1 + 1;
-        if (mod == 1) {
-          br += .3;
-        } else if (mod == 2) {
-          br += .7;
-        }
+        const br = units[i][j].split("-").map(value => Math.round(parseInt(value, 10)*10/3)/10 + 1).join("-");
         const cellInfo = document.createTextNode(br);
         cell.appendChild(cellInfo);
       } else if (j==11) {

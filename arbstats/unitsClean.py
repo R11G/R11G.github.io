@@ -41,12 +41,14 @@ with open("arbstats/unitsClean.csv", "w", encoding='utf-8') as out:
     slm = ""
     rpm = ""
     rank = ""
-    abr = ""
-    rbr = ""
+    abr = 0
+    rbr = 0
     country = ""
     type = ""
     cltype = ""
     output = {}
+    abrs = set()
+    rbrs = set()
     for line in data_lines:
         if line.startswith("  \""):
             id = line[line.find('"')+1:line.rfind('"')]
@@ -72,9 +74,11 @@ with open("arbstats/unitsClean.csv", "w", encoding='utf-8') as out:
             elif line.startswith("    \"rank"):
                 rank = line[line.find(':')+2:line.rfind(',')]
             elif line.startswith("    \"economicRankArcade"):
-                abr = line[line.find(':')+2:line.rfind(',')]
+                abr = int(line[line.find(':')+2:line.rfind(',')])
+                abrs.add(abr)
             elif line.startswith("    \"economicRankHistorical"):
-                rbr = line[line.find(':')+2:line.rfind(',')]
+                rbr = int(line[line.find(':')+2:line.rfind(',')])
+                rbrs.add(rbr)
             elif line.startswith("    \"country"):
                 country = line[line.find('_')+1:line.rfind(',')-1]
             elif line.startswith("    \"unitClass"):
@@ -96,12 +100,18 @@ with open("arbstats/unitsClean.csv", "w", encoding='utf-8') as out:
                 else:
                     ctype = "GE"
                 cost = line[line.find(':')+2:line.rfind(',')]
-            elif line.startswith("    \"weapons"):
+            elif line.startswith("        \"addMrank\":"):
+                add = int(line[line.find(':')+2:line.rfind(',')])
+                abrs.add(abr+add)
+                rbrs.add(rbr+add)
+            elif line.startswith("  },"):
+                abrs = "-".join(map(str, sorted(abrs)))
+                rbrs = "-".join(map(str, sorted(rbrs)))
                 name = str(ids.get(id))
                 if name == "None":
                     if (type == "" and cltype == "human"):
                         type = "human"
-                    output[id] = (id, cost+ctype, rp, repair, rcost, slm, rpm, rank, abr, rbr, country, cltype, type)
+                    output[id] = (id, cost+ctype, rp, repair, rcost, slm, rpm, rank, abrs, rbrs, country, cltype, type)
                 elif name != "":
                     if not (id.endswith("_killstreak") or id.endswith("_missile_test") or id.endswith("_event") or id.startswith("nt_") or id.startswith("ucav_") or id.startswith("uav_")):
                         if not name[0].isalnum():
@@ -112,7 +122,7 @@ with open("arbstats/unitsClean.csv", "w", encoding='utf-8') as out:
                         name = name.replace('""', '"')
                         if (type == "" and cltype == "human"):
                             type = "human"
-                        output[id] = (name, cost+ctype, rp, repair, rcost, slm, rpm, rank, abr, rbr, country, cltype, type)
+                        output[id] = (name, cost+ctype, rp, repair, rcost, slm, rpm, rank, abrs, rbrs, country, cltype, type)
                 in_data = False
                 id = ""
                 cost = ""
@@ -128,6 +138,8 @@ with open("arbstats/unitsClean.csv", "w", encoding='utf-8') as out:
                 country = ""
                 type = ""
                 cltype = ""
+                abrs = set()
+                rbrs = set()
     for key, values in output.items():
         line = key + ";" + ";".join(map(str, values)) + "\n"
         out.write(line)
