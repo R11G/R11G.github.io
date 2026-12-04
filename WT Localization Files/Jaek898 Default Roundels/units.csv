@@ -887,6 +887,19 @@ germ_pzkpfw_VI_ausf_h1_tiger_west_shop;Tiger West
 germ_pzkpfw_VI_ausf_h1_tiger_west_0;Pz.Kpfw. VI Tiger Ausf. H1 Westfront
 germ_pzkpfw_VI_ausf_h1_tiger_west_1;Tiger West
 germ_pzkpfw_VI_ausf_h1_tiger_west_2;Tiger West
+shop/group/germ_kit_4rank_group;Remnants
+germ_pzkpfw_VI_ausf_b_tiger_IIh_kit_4rank_shop;Tiger II
+germ_pzkpfw_VI_ausf_b_tiger_IIh_kit_4rank_0;Pz.Kpfw. Tiger Ausf. B
+germ_pzkpfw_VI_ausf_b_tiger_IIh_kit_4rank_1;Tiger II
+germ_pzkpfw_VI_ausf_b_tiger_IIh_kit_4rank_2;Tiger II
+germ_panzerjager_tiger_kit_4rank_shop;Jagdtiger
+germ_panzerjager_tiger_kit_4rank_0;Jagdpanzer VI Jagdtiger
+germ_panzerjager_tiger_kit_4rank_1;Jagdtiger
+germ_panzerjager_tiger_kit_4rank_2;Jagdtiger
+germ_flakpanzer_IV_Kugelblitz_kit_4rank_shop;Kugelblitz
+germ_flakpanzer_IV_Kugelblitz_kit_4rank_0;Flakpanzer IV Kugelblitz
+germ_flakpanzer_IV_Kugelblitz_kit_4rank_1;Kugelblitz
+germ_flakpanzer_IV_Kugelblitz_kit_4rank_2;Kugelblitz
 germ_pzkpfw_VI_ausf_h1_tiger_shop;Tiger H1
 germ_pzkpfw_VI_ausf_h1_tiger_0;Pz.Kpfw. VI Tiger Ausf. H1
 germ_pzkpfw_VI_ausf_h1_tiger_1;Tiger H1
@@ -1199,6 +1212,10 @@ us_hstv_l_shop;HSTV-L
 us_hstv_l_0;High Survivability Test Vehicle — Lightweight
 us_hstv_l_1;HSTV-L
 us_hstv_l_2;HSTV-L
+us_himag_shop;HIMAG
+us_himag_0;High Mobility/Agility Vehicle
+us_himag_1;HIMAG
+us_himag_2;HIMAG
 us_m10_booker_late_shop;M10 Booker
 us_m10_booker_late_0;M10 Booker
 us_m10_booker_late_1;M10 Booker
@@ -2611,6 +2628,10 @@ it_leopard_1a5_shop;▄Leopard 1A5
 it_leopard_1a5_0;▄Leopard 1A5
 it_leopard_1a5_1;▄Leopard 1A5
 it_leopard_1a5_2;▄Leopard 1A5
+germ_leopard_1a3_shop;Leopard A3A1
+germ_leopard_1a3_0;Leopard A3A1
+germ_leopard_1a3_1;Leopard A3A1
+germ_leopard_1a3_2;Leopard A3A1
 germ_leopard_1a5_shop;Leopard 1A5
 germ_leopard_1a5_0;Leopard 1A5
 germ_leopard_1a5_1;Leopard 1A5
@@ -3243,6 +3264,10 @@ fr_vbci_shop;VBCI
 fr_vbci_0;VBCI (VCI)
 fr_vbci_1;VBCI
 fr_vbci_2;VBCI
+fr_vbci_philoctetes_shop;VBCI/T40
+fr_vbci_philoctetes_0;VBCI/T40
+fr_vbci_philoctetes_1;VBCI/T40
+fr_vbci_philoctetes_2;VBCI/T40
 fr_cv_9035_nl_shop;CV 9035NL
 fr_cv_9035_nl_0;Infanteriegevechtsvoertuig CV 9035NL
 fr_cv_9035_nl_1;CV 9035NL
@@ -5295,6 +5320,10 @@ su_22m4_de_wtd61_shop;◄Su-22M4 WTD61
 su_22m4_de_wtd61_0;◄Su-22M4 WTD61 "Fitter-K"
 su_22m4_de_wtd61_1;◄Su-22M4 WTD61
 su_22m4_de_wtd61_2;◄Su-22M4 WTD61
+su_22m4_iriaf_shop;▄Su-22M4
+su_22m4_iriaf_0;▄Su-22M4
+su_22m4_iriaf_1;▄Su-22M4
+su_22m4_iriaf_2;▄Su-22M4
 su_25_shop;Su-25
 su_25_0;Su-25 "Frogfoot-A"
 su_25_1;Su-25
@@ -6213,6 +6242,10 @@ j_11b_shop;J-11B
 j_11b_0;J-11B "Flanker-L"
 j_11b_1;J-11B
 j_11b_2;J-11B
+j_15_shop;J-15
+j_15_0;J-15 Flying Shark
+j_15_1;J-15
+j_15_2;J-15
 j_15t_shop;J-15T
 j_15t_0;J-15T Flying Shark "Flanker-X2"
 j_15t_1;J-15T
@@ -6221,6 +6254,10 @@ j_16_shop;J-16
 j_16_0;J-16 Hidden Dragon "Flanker-N"
 j_16_1;J-16
 j_16_2;J-16
+j_35_shop;J-35
+j_35_0;J-35 Blue Shark
+j_35_1;J-35
+j_35_2;J-35
 shop/group/j_11_group;J-11
 q_5_early_shop;Q-5
 q_5_early_0;Q-5 "Fantan"
@@ -6524,6 +6561,10 @@ h-75n_shop;Hawk H-75N
 h-75n_0;Hawk H-75N
 h-75n_1;Hawk H-75N
 h-75n_2;Hawk H-75N
+p_35a_shop;P-35A
+p_35a_0;P-35A
+p_35a_1;P-35A
+p_35a_2;P-35A
 p-36a_shop;P-36A
 p-36a_0;P-36A Hawk
 p-36a_1;P-36A
@@ -7530,6 +7571,10 @@ spitfire_fr_mk14e_belgium_shop;▄Spitfire FR Mk XIVe
 spitfire_fr_mk14e_belgium_0;▄Spitfire FR Mk XIVe
 spitfire_fr_mk14e_belgium_1;▄Spitfire FR Mk XIVe
 spitfire_fr_mk14e_belgium_2;▄Spitfire FR Mk XIVe
+r_38_belgium_shop;▄R-38
+r_38_belgium_0;▄R-38
+r_38_belgium_1;▄R-38
+r_38_belgium_2;▄R-38
 hunter_f9_rhodesia_shop;Hunter FGA.9
 hunter_f9_rhodesia_0;Hunter FGA.9
 hunter_f9_rhodesia_1;Hunter FGA.9
@@ -8887,6 +8932,10 @@ mirage_2000d_rmv_shop;Mirage 2000D-RMV
 mirage_2000d_rmv_0;Mirage 2000D-RMV
 mirage_2000d_rmv_1;Mirage 2000D-RMV
 mirage_2000d_rmv_2;Mirage 2000D-RMV
+mirage_2000_9ead_uae_shop;▄Mirage 2000-9EAD
+mirage_2000_9ead_uae_0;▄Mirage 2000-9EAD
+mirage_2000_9ead_uae_1;▄Mirage 2000-9EAD
+mirage_2000_9ead_uae_2;▄Mirage 2000-9EAD
 mirage_4000_shop;Mirage 4000
 mirage_4000_0;Mirage 4000
 mirage_4000_1;Mirage 4000
@@ -9879,6 +9928,10 @@ it_centauro_2_shop;Centauro II (P)
 it_centauro_2_0;Blindo pesante Centauro II, Prototipo
 it_centauro_2_1;Centauro II (P)
 it_centauro_2_2;Centauro II (P)
+it_c1_ariete_hitfact_mk2_shop;C1 Hitfact Mk.2
+it_c1_ariete_hitfact_mk2_0;C1 Ariete Hitfact Mk.2
+it_c1_ariete_hitfact_mk2_1;C1 Hitfact Mk.2
+it_c1_ariete_hitfact_mk2_2;C1 Hitfact Mk.2
 it_fiat_cm52_shop;CM52
 it_fiat_cm52_0;Complesso da 12.7mm su CM 52
 it_fiat_cm52_1;CM52
@@ -10883,6 +10936,10 @@ us_m901_itv_shop;M901
 us_m901_itv_0;Combat Vehicle, Anti-tank, Improved TOW Vehicle, M901
 us_m901_itv_1;M901
 us_m901_itv_2;M901
+us_m1134_shop;M1134
+us_m1134_0;Antitank Guided Missile Vehicle M1134
+us_m1134_1;M1134
+us_m1134_2;M1134
 it_c13_tua_shop;C13/TUA
 it_c13_tua_0;OTO C13/TUA
 it_c13_tua_1;C13/TUA
@@ -11061,10 +11118,18 @@ mig_29kr_9_41r_shop;MiG-29KR
 mig_29kr_9_41r_0;MiG-29KR Izdeliye 9-41R "Fulcrum-D"
 mig_29kr_9_41r_1;MiG-29KR
 mig_29kr_9_41r_2;MiG-29KR
+mig_29k_india_shop;▄MiG-29K
+mig_29k_india_0;▄MiG-29K
+mig_29k_india_1;▄MiG-29K
+mig_29k_india_2;▄MiG-29K
 mig_29smt_9_19_missile_test_shop;MiG-29SMT (9-19)
 mig_29smt_9_19_missile_test_0;MiG-29SMT (9-19)
 mig_29smt_9_19_missile_test_1;MiG-29SMT (9-19)
 mig_29smt_9_19_missile_test_2;MiG-29SMT (9-19)
+mig_29m2_egypt_shop;▄MiG-29M2
+mig_29m2_egypt_0;▄MiG-29M2
+mig_29m2_egypt_1;▄MiG-29M2
+mig_29m2_egypt_2;▄MiG-29M2
 mig_35_shop;MiG-35S
 mig_35_0;MiG-35S "Fulcrum-F"
 mig_35_1;MiG-35S
@@ -11121,6 +11186,10 @@ su_33_shop;Su-33
 su_33_0;Su-33 "Flanker-D"
 su_33_1;Su-33
 su_33_2;Su-33
+su_35s_shop;Su-35S
+su_35s_0;Su-35S
+su_35s_1;Su-35S
+su_35s_2;Su-35S
 f-4c_shop;F-4C
 f-4c_0;F-4C Phantom II
 f-4c_1;F-4C
@@ -11158,6 +11227,10 @@ f-4f_kws_lv_shop;◄F-4F ICE
 f-4f_kws_lv_0;◄F-4F KWS LV (ICE) Phantom II
 f-4f_kws_lv_1;◄F-4F ICE
 f-4f_kws_lv_2;◄F-4F ICE
+f_4f_kws_lv_wtd61_shop;◄F-4F KWS LV WTD61
+f_4f_kws_lv_wtd61_0;◄F-4F KWS LV (ICE) Phantom II WTD61
+f_4f_kws_lv_wtd61_1;◄F-4F KWS LV WTD61
+f_4f_kws_lv_wtd61_2;◄F-4F KWS LV WTD61
 f-4ej_shop;F-4EJ
 f-4ej_0;F-4EJ Phantom II
 f-4ej_1;F-4EJ
@@ -11451,6 +11524,38 @@ f_16xl_shop;F-16XL
 f_16xl_0;F-16XL-1
 f_16xl_1;F-16XL
 f_16xl_2;F-16XL
+f_35a_shop;F-35A
+f_35a_0;F-35A
+f_35a_1;F-35A
+f_35a_2;F-35A
+f_35a_raaf_shop;▄F-35A
+f_35a_raaf_0;▄F-35A
+f_35a_raaf_1;▄F-35A
+f_35a_raaf_2;▄F-35A
+f_35a_netherlands_shop;◘F-35A
+f_35a_netherlands_0;◘F-35A
+f_35a_netherlands_1;◘F-35A
+f_35a_netherlands_2;◘F-35A
+f_35a_japan_shop;▅F-35A
+f_35a_japan_0;▅F-35A
+f_35a_japan_1;▅F-35A
+f_35a_japan_2;▅F-35A
+f_35a_italy_shop;▄F-35A
+f_35a_italy_0;▄F-35A
+f_35a_italy_1;▄F-35A
+f_35a_italy_2;▄F-35A
+f_35a_germany_shop;◄F-35A
+f_35a_germany_0;◄F-35A
+f_35a_germany_1;◄F-35A
+f_35a_germany_2;◄F-35A
+f_35a_finland_shop;▄F-35A
+f_35a_finland_0;▄F-35A
+f_35a_finland_1;▄F-35A
+f_35a_finland_2;▄F-35A
+f_35i_adir_shop;F-35I
+f_35i_adir_0;F-35I Adir
+f_35i_adir_1;F-35I
+f_35i_adir_2;F-35I
 mi_24p_german_hfs80_shop;◊Mi-24P HFS 80
 mi_24p_german_hfs80_0;◊Mi-24P HFS 80 "Hind-F"
 mi_24p_german_hfs80_1;◊Mi-24P HFS 80
@@ -12336,6 +12441,10 @@ cn_zbd_04_shop;ZBD04
 cn_zbd_04_0;ZhuangJia BuBing LÜDai 04
 cn_zbd_04_1;ZBD04
 cn_zbd_04_2;ZBD04
+cn_vn_20_shop;VN20
+cn_vn_20_0;VN20
+cn_vn_20_1;VN20
+cn_vn_20_2;VN20
 cn_ztz_59a_shop;ZTZ59A
 cn_ztz_59a_0;ZTZ59A
 cn_ztz_59a_1;ZTZ59A
@@ -15167,6 +15276,8 @@ shop/group/germ_westfalen_helgoland_group;SMS Westfalen/Helgoland
 shop/group/us_cruiser_northampton_pensacola_group;USS Northampton/Portland/Pensacola
 shop/group/ussr_cruiser_chapaev_kutuzov_group;Project 68
 shop/group/jp_cruiser_furutaka_aoba_group;IJN Furutaka/Aoba
+shop/group/us_cruiser_atlanta_juneau_group;USS Atlanta/USS Juneau
+shop/group/fr_destroyer_kleber_duchaffault_group;Kleber/Duchaffault
 jp_armoredcruiser_kurama_shop;IJN Kurama
 jp_armoredcruiser_kurama_0;Ibuki-class, IJN Kurama, 1920
 jp_armoredcruiser_kurama_1;IJN Kurama
@@ -16040,6 +16151,38 @@ us_pce_842_class_shop;PCE-842
 us_pce_842_class_0;PCE-842-class, PCE-842
 us_pce_842_class_1;PCE-842
 us_pce_842_class_2;PCE-842
+uk_battleship_king_georg_v_shop;HMS King George V
+uk_battleship_king_georg_v_0;King George V-class, HMS King George V (41), 1945
+uk_battleship_king_georg_v_1;HMS King George V
+uk_battleship_king_georg_v_2;HMS King George V
+us_cruiser_juneau_class_shop;USS Juneau
+us_cruiser_juneau_class_0;Juneau-class, USS Juneau (CLAA-119), 1952
+us_cruiser_juneau_class_1;USS Juneau
+us_cruiser_juneau_class_2;USS Juneau
+us_mark6_shop;Mark VI
+us_mark6_0;Mark VI patrol boat
+us_mark6_1;Mark VI
+us_mark6_2;Mark VI
+ussr_tk_1003_shop;TK-1003
+ussr_tk_1003_0;S-14-class, TK-1003
+ussr_tk_1003_1;TK-1003
+ussr_tk_1003_2;TK-1003
+germ_type148_marder_shop;Marder
+germ_type148_marder_0;Tiger-class, Marder (S44)
+germ_type148_marder_1;Marder
+germ_type148_marder_2;Marder
+jp_destroyer_akizuki1959_shop;JDS Akizuki
+jp_destroyer_akizuki1959_0;Akizuki class, JDS Akizuki, 1960
+jp_destroyer_akizuki1959_1;JDS Akizuki
+jp_destroyer_akizuki1959_2;JDS Akizuki
+fr_destroyer_jurien_de_la_graviere_class_duchaffault_shop;Duchaffault
+fr_destroyer_jurien_de_la_graviere_class_duchaffault_0;Jurien de la Gravière-class, Duchaffault, 1948
+fr_destroyer_jurien_de_la_graviere_class_duchaffault_1;Duchaffault
+fr_destroyer_jurien_de_la_graviere_class_duchaffault_2;Duchaffault
+us_sub_cachalot_shop;USS Cachalot
+us_sub_cachalot_0;Cachalot-class, USS Cachalot (SS-170), 1939
+us_sub_cachalot_1;USS Cachalot
+us_sub_cachalot_2;USS Cachalot
 cn_cm_34_shop;CM34
 cn_cm_34_0;CM34
 cn_cm_34_1;CM34
@@ -16105,12 +16248,24 @@ ussr_ai_tbm_9k79_tochka_2;9K79 TBM
 ussr_ai_tbm_9k720_m_iskander_0;TBM 9K720 "Iskander-M"
 ussr_ai_tbm_9k720_m_iskander_1;TBM 9K720 "Iskander-M"
 ussr_ai_tbm_9k720_m_iskander_2;TBM 9K720 "Iskander-M"
+ussr_ai_coastal_asm_3k60_bal_0;3K60 "Bal" coastal defense missile system
+ussr_ai_coastal_asm_3k60_bal_1;3K60 "Bal" coastal defense missile system
+ussr_ai_coastal_asm_3k60_bal_2;3K60 "Bal" coastal defense missile system
+ussr_ai_coastal_asm_4k51_rubezh_0;4K51 "Rubezh" coastal defense missile system
+ussr_ai_coastal_asm_4k51_rubezh_1;4K51 "Rubezh" coastal defense missile system
+ussr_ai_coastal_asm_4k51_rubezh_2;4K51 "Rubezh" coastal defense missile system
+ussr_ai_tbm_9k72_elbrus_0;9K72 "Elbrus" tactical ballistic missile
+ussr_ai_tbm_9k72_elbrus_1;9K72 "Elbrus" tactical ballistic missile
+ussr_ai_tbm_9k72_elbrus_2;9K72 "Elbrus" tactical ballistic missile
 ussr_ai_tbm_9k720_k_iskander_0;GLCM 9K720 "Iskander-K"
 ussr_ai_tbm_9k720_k_iskander_1;GLCM 9K720 "Iskander-K"
 ussr_ai_tbm_9k720_k_iskander_2;GLCM 9K720 "Iskander-K"
 us_ai_tbm_m752_lance_0;MGM-52 TBM
 us_ai_tbm_m752_lance_1;MGM-52 TBM
-us_ai_tbm_m752_lance;TBM
+us_ai_tbm_m752_lance_2;MGM-52 TBM
+us_ai_coastal_asm_hcds_harpoon_0;HCDS "Harpoon" coastal defense missile system
+us_ai_coastal_asm_hcds_harpoon_1;HCDS "Harpoon" coastal defense missile system
+us_ai_coastal_asm_hcds_harpoon_2;HCDS "Harpoon" coastal defense missile system
 us_ai_sam_launcher_m901_0;M901 [Patriot TEL]
 us_ai_sam_launcher_m901_1;M901 [Patriot TEL]
 us_ai_sam_launcher_m901_2;M901 [Patriot TEL]
@@ -16159,4 +16314,16 @@ uk_arjun_mk1_shop;Arjun Mk 1
 uk_arjun_mk1_0;Arjun Mk 1
 uk_arjun_mk1_1;Arjun Mk 1
 uk_arjun_mk1_2;Arjun Mk 1
+ussr_aero_nkl_26_shop;NKL-26
+ussr_aero_nkl_26_0;NKL-26
+ussr_aero_nkl_26_1;NKL-26
+ussr_aero_nkl_26_2;NKL-26
+ussr_aero_nkl_26_42_shop;NKL-26-42
+ussr_aero_nkl_26_42_0;NKL-26-42
+ussr_aero_nkl_26_42_1;NKL-26-42
+ussr_aero_nkl_26_42_2;NKL-26-42
+sw_aero_mr_vp_shop;MR-VP
+sw_aero_mr_vp_0;MR-VP
+sw_aero_mr_vp_1;MR-VP
+sw_aero_mr_vp_2;MR-VP
 SHIPS_LANG_KEEP_IT_ALWAYS_FIRST;
