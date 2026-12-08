@@ -1108,7 +1108,7 @@ su_15tm;Su-15TM;530000SL;190000;222.58;14665;3.8;2.26;6;26;26;ussr;fighter;air
 su_17m2;Su-17M2;580000SL;210000;90.12;12410;3.09;2.32;7;30;27;ussr;assault;air
 su_17m4;Su-17M4;720000SL;260000;174.12;11826;3.26;2.44;7;31;30;ussr;assault;air
 su_22m4;Su-22M4 (Germany);720000SL;260000;174.12;11826;3.26;2.44;7;31;30;germany;assault;air
-su_22m4_iriaf;Su-22M4 (USSR);msi_notebookLT;290000;108.12;11912;3.29;2.5;8;31;30;ussr;assault;air
+su_22m4_iriaf;Su-22M4 (USSR);winter_2027LT;290000;108.12;11912;3.29;2.5;7;31;30;ussr;assault;air
 su_22m4_de_wtd61;Su-22M4 WTD61 (Germany);9620GE;260000;94.58999999999999;5627;6.81;2.44;7;31;30;germany;assault;air
 su_24m;Su-24M;720000SL;260000;144.12;11055;3.4;2.44;7;32;31;ussr;assault;air
 su_34;Su-34;940000SL;350000;120.12;12756;2.91;2.62;8;39;39;ussr;assault;air
@@ -1285,7 +1285,7 @@ md_460;Super Mystere B2;480000SL;86000;78.12;12656;3.8;2.2;6;24;24;france;fighte
 md_460_yt_cup_2019;Super Mystere B2 (France);420000SL;150000;78.12;12656;3.8;2.14;6;24;24;france;fighter;air
 md_460_usa;Super Mystere B2;380000SL;135000;78.12;12656;3.8;2.08;6;24;24;usa;fighter;air
 ms_410c1;M.S.410;10000SL;7900;0.3433333333333333;919;0.59;1.12;2;4;4;france;fighter;air
-r_38_belgium;R-38 (France);700GL;7900;0.22666666666666668;451;1.17;1.12;2;4;4;france;fighter;air
+r_38_belgium;R-38 (France);winter_2027LT;7900;0.22666666666666668;451;1.17;1.12;2;4;4;france;fighter;air
 md_450b_barougan;M.D.450B Barougan;300000SL;53000;192.37666666666667;13066;3.61;1.96;5;19;20;france;fighter;air
 d_520_france;D.520;22000SL;5600;1.4000000000000001;1674;0.99;1.24;2;6;6;france;fighter;air
 so_4050_vautour_2a;S.O.4050 Vautour IIA;480000SL;86000;217.14;14880;2.67;2.2;6;26;23;france;bomber;air
@@ -1616,6 +1616,7 @@ ussr_9a33bm3;Osa-AKM;710000SL;260000;114.12;6666;1.93;2.32;7;29;29;ussr;SPAA;whe
 ussr_t_80u;T-80U;950000SL;350000;120.12;6695;1.91;2.44;7;33;33;ussr;tank;tank
 ussr_t_80uk;T-80UK;1000000SL;550000;120.12;6695;1.91;2.44;7;33;33;ussr;tank;tank
 ussr_t_80bvm;T-80BVM;1080000SL;400000;120.12;6742;1.94;2.5;8;37;37;ussr;tank;tank
+ussr_t_80bv_rm;T-80BV-RM;1100000SL;410000;132.12;6875;1.89;2.56;8;37;37;ussr;tank;tank
 ussr_t_90a;T-90A;830000SL;300000;114.12;6542;1.96;2.38;7;30;30;ussr;tank;tank
 ussr_t_90m_2020;T-90M;1100000SL;410000;126.12;6796;1.96;2.56;8;36;36;ussr;tank;tank
 ussr_t_90m_arena_m;T-90M (Arena-M);1120000SL;420000;132.12;6932;1.91;2.62;8;37;37;ussr;tank;tank
@@ -1924,7 +1925,7 @@ us_losat_ccv;LOSAT;craft_2023_autumnLT;300000;120.12;6605;2.1;2.38;7;27;27;usa;t
 us_ccvl;CCVL;craft_2022_autumnLT;260000;102.12;5611;1.73;2.32;7;27;28;usa;tank;tank
 us_m10_booker_late;M10 Booker;830000SL;300000;108.12;6168;1.66;2.38;7;30;30;usa;tank;tank
 us_hstv_l;HSTV-L;950000SL;350000;114.12;5937;1.63;2.44;7;35;35;usa;tank;tank
-us_himag;HIMAG;msi_notebookLT;350000;114.12;5825;1.6;2.44;7;35;35;usa;tank;tank
+us_himag;HIMAG;winter_2027LT;350000;114.12;5825;1.6;2.44;7;35;35;usa;tank;tank
 us_rdf_lt;RDF/LT;9620GL;350000;81.09;2963;3.21;2.44;7;35;35;usa;tank;tank
 us_m41_walker_bulldog;M41A1;155000SL;46000;22.493333333333336;3101;1.28;1.6;4;15;16;usa;tank;tank
 us_xm_800t;XM800T;380000SL;135000;84.12;5746;1.72;2.08;6;23;24;usa;tank;tank
@@ -2087,7 +2088,7 @@ us_m60a2;M60A2;380000SL;135000;90.12;6831;2.03;2.08;6;21;22;usa;tank;tank
 us_m1128_wolfpack;M1128 Wolfpack;9270GE;260000;72.09;2762;3.45;2.32;7;26;28;usa;tank;wheeled_vehicle
 us_m1128_mgs;M1128;710000SL;260000;96.12;5611;1.73;2.32;7;26;28;usa;tank;wheeled_vehicle
 us_m901_itv;M901;450000SL;400000;96.12;6726;2.1;2.14;6;22;22;usa;tank_destroyer;tank
-us_m1134;M1134;520000SL;190000;102.12;7046;2.1;2.2;6;24;24;usa;tank_destroyer;wheeled_vehicle
+us_m1134;M1134;520000SL;190000;96.12;7046;2.1;2.2;6;24;24;usa;tank_destroyer;wheeled_vehicle
 germ_mkpz_m47;mKPz M47 G;8200GE;105000;49.59;3241;4.04;1.96;5;19;19;germany;tank;tank
 germ_mkpz_m48a2c;M48A2 C;270000SL;95000;66.12;6171;1.96;1.9;5;20;20;germany;tank;tank
 germ_mkpz_m48a2ga2;M48A2 G A2;340000SL;120000;78.12;6375;1.97;2.02;5;22;22;germany;tank;tank
@@ -2582,7 +2583,7 @@ jp_sub_i_ii_20mm;SUB-I-II;155000SL;46000;22.493333333333336;2996;1.41;1.6;4;13;1
 jp_type_87;Type 87;380000SL;135000;84.12;5658;1.88;2.08;6;23;23;japan;SPAA;tank
 jp_m163_vulcan;M163 (Japan);270000SL;95000;60.120000000000005;4897;1.82;1.9;5;20;19;japan;SPAA;tank
 jp_type_93;Type 93;710000SL;260000;108.12;6528;2.1;2.32;7;26;26;japan;SPAA;wheeled_vehicle
-jp_mmpm;jp_mmpm;950000SL;350000;120.12;6124;1.62;2.44;7;30;30;japan;tank;wheeled_vehicle
+jp_mmpm;MMPM;950000SL;350000;120.12;6124;1.62;2.44;7;30;30;japan;tank;wheeled_vehicle
 jp_type_81_tansam;Type 81 (C);830000SL;300000;114.12;6553;1.96;2.38;7;32;32;japan;SPAA;wheeled_vehicle
 jp_type_81_tansam_fcs;Tan-SAM Kai (TADS);1080000SL;400000;144.12;9542;2.1;2.5;8;33;33;japan;SPAA;wheeled_vehicle
 jp_type_81_tansam_launcher;Tan-SAM Kai (TEL);msi_notebookLT;400000;144.12;9542;2.1;2.5;8;33;33;japan;SPAA;wheeled_vehicle
@@ -3095,7 +3096,7 @@ us_erie_class;Erie;31000SL;13000;7.72;3774;3.8;1.3;2;10;10;usa;destroyer;ship
 jp_cruiser_takao;IJN Takao;280000SL;90000;181.77666666666667;16122;6.0;1.84;5;15;15;japan;cruiser;ship
 uk_cruiser_danae_class;HMS Danae;55000SL;18000;28.493333333333336;6979;6.0;1.42;3;11;11;britain;cruiser;ship
 us_cruiser_juneau_class;USS Juneau;230000SL;36000;175.79666666666665;15274;6.0;1.78;4;14;14;usa;cruiser;ship
-uk_battleship_king_georg_v;HMS King George V;msi_notebookLT;260000;227.96333333333334;46672;6.0;2.14;6;21;21;britain;cruiser;ship
+uk_battleship_king_georg_v;HMS King George V;winter_2027LT;260000;227.96333333333334;46672;6.0;2.14;6;21;21;britain;cruiser;ship
 jp_destroyer_akizuki1959;JDS Akizuki;150000SL;46000;60.120000000000005;8958;6.0;1.66;4;13;13;japan;destroyer;ship
 fr_destroyer_jurien_de_la_graviere_class_duchaffault;Duchaffault;16000SL;4500;2.1366666666666667;2435;2.42;1.18;2;10;10;france;destroyer;ship
 us_sub_cachalot;USS Cachalot;70000SL;21000;30.12;5490;5.57;1.48;3;10;10;usa;destroyer;ship

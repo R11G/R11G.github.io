@@ -1112,6 +1112,10 @@ jp_type_93_shop;Type 93
 jp_type_93_0;Type 93
 jp_type_93_1;Type 93
 jp_type_93_2;Type 93
+jp_mmpm_shop;MMPM
+jp_mmpm_0;Middle-range Multi-Purpose Missile
+jp_mmpm_1;MMPM
+jp_mmpm_2;MMPM
 jp_type_87_shop;Type 87
 jp_type_87_0;Twin 35 mm Self-Propelled Gun Type 87
 jp_type_87_1;Type 87
@@ -10288,6 +10292,10 @@ ussr_t_80bvm_shop;T-80BVM
 ussr_t_80bvm_0;T-80BVM
 ussr_t_80bvm_1;T-80BVM
 ussr_t_80bvm_2;T-80BVM
+ussr_t_80bv_rm_shop;T-80BV-RM
+ussr_t_80bv_rm_0;T-80BV-RM
+ussr_t_80bv_rm_1;T-80BV-RM
+ussr_t_80bv_rm_2;T-80BV-RM
 tu_95m_shop;Tu-95M
 tu_95m_0;Tu-95M "Bear-A"
 tu_95m_1;Tu-95M
