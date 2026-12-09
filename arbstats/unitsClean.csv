@@ -2583,7 +2583,7 @@ jp_sub_i_ii_20mm;SUB-I-II;155000SL;46000;22.493333333333336;2996;1.41;1.6;4;13;1
 jp_type_87;Type 87;380000SL;135000;84.12;5658;1.88;2.08;6;23;23;japan;SPAA;tank
 jp_m163_vulcan;M163 (Japan);270000SL;95000;60.120000000000005;4897;1.82;1.9;5;20;19;japan;SPAA;tank
 jp_type_93;Type 93;710000SL;260000;108.12;6528;2.1;2.32;7;26;26;japan;SPAA;wheeled_vehicle
-jp_mmpm;MMPM;950000SL;350000;120.12;6124;1.62;2.44;7;30;30;japan;tank;wheeled_vehicle
+jp_mmpm;MMPM;950000SL;350000;120.12;5825;1.6;2.44;7;30;30;japan;tank_destroyer;wheeled_vehicle
 jp_type_81_tansam;Type 81 (C);830000SL;300000;114.12;6553;1.96;2.38;7;32;32;japan;SPAA;wheeled_vehicle
 jp_type_81_tansam_fcs;Tan-SAM Kai (TADS);1080000SL;400000;144.12;9542;2.1;2.5;8;33;33;japan;SPAA;wheeled_vehicle
 jp_type_81_tansam_launcher;Tan-SAM Kai (TEL);msi_notebookLT;400000;144.12;9542;2.1;2.5;8;33;33;japan;SPAA;wheeled_vehicle
@@ -3099,7 +3099,7 @@ us_cruiser_juneau_class;USS Juneau;230000SL;36000;175.79666666666665;15274;6.0;1
 uk_battleship_king_georg_v;HMS King George V;winter_2027LT;260000;227.96333333333334;46672;6.0;2.14;6;21;21;britain;cruiser;ship
 jp_destroyer_akizuki1959;JDS Akizuki;150000SL;46000;60.120000000000005;8958;6.0;1.66;4;13;13;japan;destroyer;ship
 fr_destroyer_jurien_de_la_graviere_class_duchaffault;Duchaffault;16000SL;4500;2.1366666666666667;2435;2.42;1.18;2;10;10;france;destroyer;ship
-us_sub_cachalot;USS Cachalot;70000SL;21000;30.12;5490;5.57;1.48;3;10;10;usa;destroyer;ship
+us_sub_cachalot;USS Cachalot;70000SL;21000;24.12;5490;5.57;1.48;3;10;10;usa;destroyer;ship
 us_sub_tang;Type Tang;87000SL;25000;42.12;6422;6.0;1.54;3;11;11;usa;destroyer;ship
 germ_sub_type_21;Type XXI;87000SL;25000;42.12;6422;6.0;1.54;3;11;11;germany;destroyer;ship
 ussr_1124_art;Pr.1124 early;22000SL;11000;1.4000000000000001;1346;0.84;1.24;2;4;4;ussr;gun_boat;fast_ship
