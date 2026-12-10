@@ -15318,10 +15318,18 @@ ussr_destroyer_pr45_shop;Opytny
 ussr_destroyer_pr45_0;Pr.45, Opytny, 1942
 ussr_destroyer_pr45_1;Opytny
 ussr_destroyer_pr45_2;Opytny
-germ_sub_type_7_shop;Type VII
-germ_sub_type_7_0;Type VII
-germ_sub_type_7_1;Type VII
-germ_sub_type_7_2;Type VII
+germ_sub_type_7_shop;U27
+germ_sub_type_7_0;Type VII, U27
+germ_sub_type_7_1;U27
+germ_sub_type_7_2;U27
+germ_sub_type_7b_shop;U45
+germ_sub_type_7b_0;Type VIIB, U45
+germ_sub_type_7b_1;U45
+germ_sub_type_7b_2;U45
+germ_sub_type_7c_41_shop;U292
+germ_sub_type_7c_41_0;Type VIIC/41, U292
+germ_sub_type_7c_41_1;U292
+germ_sub_type_7c_41_2;U292
 germ_sub_type_21_shop;Type XXI
 germ_sub_type_21_0;Type XXI
 germ_sub_type_21_1;Type XXI
@@ -16191,6 +16199,10 @@ us_sub_cachalot_shop;USS Cachalot
 us_sub_cachalot_0;Cachalot-class, USS Cachalot (SS-170), 1939
 us_sub_cachalot_1;USS Cachalot
 us_sub_cachalot_2;USS Cachalot
+us_sub_porpoise_shop;USS Porpoise
+us_sub_porpoise_0;Porpoise-class, USS Porpoise (SS-172), 1942
+us_sub_porpoise_1;USS Porpoise
+us_sub_porpoise_2;USS Porpoise
 cn_cm_34_shop;CM34
 cn_cm_34_0;CM34
 cn_cm_34_1;CM34
