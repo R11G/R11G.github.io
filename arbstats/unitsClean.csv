@@ -86,8 +86,8 @@ fa_18c_early;F/A-18C Early;9800GL;290000;108.08999999999999;6411;6.32;2.5;8;35;3
 fa_18c_late;F/A-18C Late;940000SL;175000;120.12;12842;3.21;2.62;8;39;39;usa;fighter;air
 fa_18d_late;F/A-18D;10160GL;350000;117.08999999999999;6506;6.43;2.62;8;38;38;usa;fighter;air
 fa_18d_late_malaysia;F/A-18D Late (Japan);940000SL;350000;120.12;12842;3.21;2.62;8;39;39;japan;fighter;air
-fa_18e_block_2;F/A-18E;1080000SL;400000;126.12;12937;3.24;2.68;9;41;41;usa;fighter;air
-fa_18f_block_2_raaf;F/A-18F (Britain);1080000SL;400000;126.12;12937;3.24;2.68;9;41;41;britain;fighter;air
+fa_18e_block_2;F/A-18E;1080000SL;400000;126.12;12937;3.24;2.68;9;41-42;41-42;usa;fighter;air
+fa_18f_block_2_raaf;F/A-18F (Britain);1080000SL;400000;126.12;12937;3.24;2.68;9;41-42;41-42;britain;fighter;air
 fa_18c_finland;F-18C (Sweden);860000SL;320000;114.12;12779;3.19;2.56;8;39;39;sweden;fighter;air
 fa_18c_mlu_2_finland;F/A-18C MLU 2 (Sweden);940000SL;350000;180.12;12842;3.21;2.62;8;39;39;sweden;fighter;air
 fa_18c_switzerland;F/A-18C (Germany);9980GL;320000;112.58999999999999;6463;6.38;2.56;8;35;35;germany;fighter;air
@@ -105,14 +105,14 @@ f_16a_block_15_ocu_belgium;F-16A OCU (France);910000SL;580000;114.12;12779;3.19;
 f_16am_block_15_mlu_belgium;F-16AM (France);940000SL;350000;120.12;12842;3.21;2.62;8;38;38;france;fighter;air
 f_16am_block_20_mlu_norway;F-16AM (Sweden);860000SL;320000;114.12;12779;3.19;2.56;8;38;38;sweden;fighter;air
 f_16am_block_20_mlu_netherlands;F-16AM (France);10160GL;350000;117.08999999999999;6506;6.43;2.62;8;38;38;france;fighter;air
-f_16bm_indonesia;f_16bm_indonesia;10160GL;350000;117.08999999999999;6506;6.43;2.62;8;38;38;japan;fighter;air
+f_16bm_indonesia;F-16BM (Japan);10160GL;350000;117.08999999999999;6506;6.43;2.62;8;38;38;japan;fighter;air
 f_16d_block_40_barak_2;F-16D Barak II;860000SL;320000;114.12;12779;3.19;2.56;8;38;38;israel;fighter;air
-f_16i_sufa;F-16I Sufa;940000SL;175000;120.12;12842;3.21;2.62;8;39;39;israel;fighter;air
+f_16i_sufa;F-16I Sufa;940000SL;175000;120.12;12842;3.21;2.62;8;39-40;39-40;israel;fighter;air
 f_16c_block_40_barak_2;F-16C Barak II;940000SL;350000;120.12;12842;3.21;2.62;8;38;39;israel;fighter;air
 f_16a_block_20_mlu;F-16A MLU (China);860000SL;320000;114.12;12779;3.19;2.56;8;38;38;china;fighter;air
 f_16xl;F-16XL;2026_09_airLT;350000;120.12;12842;3.21;2.62;8;37;37;usa;fighter;air
 j_10a;J-10A;940000SL;350000;120.12;12842;3.21;2.62;8;39;39;china;fighter;air
-j_10c;J-10C;1080000SL;400000;126.12;12937;3.24;2.68;9;41;41;china;fighter;air
+j_10c;J-10C;1080000SL;400000;126.12;12937;3.24;2.68;9;41-42;41-42;china;fighter;air
 f_16aj;F-16AJ;780000SL;290000;108.12;12684;3.16;2.5;8;35;35;japan;fighter;air
 f_2a;F-2A;940000SL;350000;120.12;12842;3.21;2.62;8;39;39;japan;fighter;air
 f_2a_adtw;F-2A ADTW;9980GL;320000;112.58999999999999;6463;6.38;2.56;8;36-38-39;36-38-39;japan;fighter;air
@@ -733,7 +733,7 @@ xp-50;XP-50;1600GE;33000;18.09;4715;4.5;1.48;3;9;9;usa;fighter;air
 xp-55;XP-55;3900GE;18000;4.1866666666666665;2093;2.88;1.36;3;8;10;usa;fighter;air
 p-51d-20-na;P-51D-20-NA;3850GL;54000;31.59;4383;4.65;1.66;4;9;9;usa;fighter;air
 p-47d-28;P-47D-28;105000SL;33000;12.12;3543;1.6;1.48;3;9;11;usa;fighter;air
-p1y1_mod11;P1Y1 mod. 11;76000SL;26000;7.223333333333334;2746;1.75;1.42;3;7;7;japan;bomber;air
+p1y1_mod11;P1Y1 mod. 11;76000SL;13000;7.223333333333334;2746;1.75;1.42;3;7;7;japan;bomber;air
 p1y1_mod11_china;P1Y1 mod. 11 (China);16000SL;9200;0.9533333333333333;1362;0.85;1.18;2;7;7;china;bomber;air
 ki-45_hei;Ki-45 Hei;6300SL;3000;0.18333333333333335;415;0.41;1.06;1;2;4;japan;assault;air
 ki-45_ko;Ki-45 Ko;2100SL;4000;0.13999999999999999;461;0.29;1.0;1;2;5;japan;fighter;air
@@ -1077,9 +1077,9 @@ tornado_ids_it;Tornado IDS (Italy);630000SL;230000;138.12;10850;3.32;2.38;7;30;3
 tornado_ids_it_mod95;Tornado IDS (1995) (Italy);720000SL;260000;150.12;11055;3.4;2.44;7;32;31;italy;assault;air
 tornado_ids_it_ret8;Tornado IDS MLU (RET.8) (Italy);780000SL;145000;162.12;11574;3.13;2.5;7;32;32;italy;assault;air
 tornado_adv;Tornado ADV;720000SL;260000;168.12;11957;3.16;2.44;7;33;33;italy;fighter;air
-ef_2000_fgr4;Typhoon FGR.4;1080000SL;400000;174.12;12937;3.24;2.68;9;41;41;britain;fighter;air
-ef_2000a;F-2000A;1080000SL;400000;174.12;12937;3.24;2.68;9;41;41;italy;fighter;air
-ef_2000_block_10;EF-2000 (Germany);1080000SL;400000;174.12;12937;3.24;2.68;9;41;41;germany;fighter;air
+ef_2000_fgr4;Typhoon FGR.4;1080000SL;400000;174.12;12937;3.24;2.68;9;41-42;41-42;britain;fighter;air
+ef_2000a;F-2000A;1080000SL;400000;174.12;12937;3.24;2.68;9;41-42;41-42;italy;fighter;air
+ef_2000_block_10;EF-2000 (Germany);1080000SL;400000;174.12;12937;3.24;2.68;9;41-42;41-42;germany;fighter;air
 ef_2000_typhoon_aesa;Typhoon (AESA);1100000SL;410000;186.12;13031;3.27;2.74;9;42;42;britain;fighter;air
 ef_2000a_aesa;F-2000A (AESA);1100000SL;410000;186.12;13031;3.27;2.74;9;42;42;italy;fighter;air
 ef_2000_aesa;EF-2000 (AESA) (Germany);1100000SL;410000;186.12;13031;3.27;2.74;9;42;42;germany;fighter;air
@@ -1133,13 +1133,13 @@ mig_35;MiG-35;1080000SL;400000;192.12;12937;3.24;2.68;9;40;40;ussr;fighter;air
 mig_29m2_egypt;MiG-29M2 (USSR);10340GL;400000;121.58999999999999;6557;6.49;2.68;8;39;39;ussr;fighter;air
 su_27;Su-27;860000SL;320000;114.12;12779;3.19;2.56;8;37;36;ussr;fighter;air
 su_27sm;Su-27SM;940000SL;350000;120.12;12842;3.21;2.62;8;39;39;ussr;fighter;air
-su_30sm;Su-30SM;1080000SL;400000;126.12;12937;3.24;2.68;9;41;41;ussr;fighter;air
+su_30sm;Su-30SM;1080000SL;400000;126.12;12937;3.24;2.68;9;41-42;41-42;ussr;fighter;air
 su_30sm2;Su-30SM2;1100000SL;410000;132.12;13031;3.27;2.74;9;42;42;ussr;fighter;air
 su_35s;Su-35S;1120000SL;420000;204.12;13031;3.27;2.8;9;42;42;ussr;fighter;air
 su_30mk2v_venezuela;Su-30MK2 AMV (USSR);10160GL;350000;117.08999999999999;6506;6.43;2.62;8;38;38;ussr;fighter;air
 su_30mkk;Su-30MKK (China);10160GL;350000;117.08999999999999;6506;6.43;2.62;8;38;38;china;fighter;air
 j_16;J-16;1100000SL;410000;132.12;13031;3.27;2.74;9;42;42;china;fighter;air
-su_30mkm;Su-30MKM (Japan);1080000SL;400000;126.12;12937;3.24;2.68;9;41;41;japan;fighter;air
+su_30mkm;Su-30MKM (Japan);1080000SL;400000;126.12;12937;3.24;2.68;9;41-42;41-42;japan;fighter;air
 su_33;Su-33;910000SL;580000;114.12;12779;3.19;2.56;8;37;36;ussr;fighter;air
 mig-21_f13;MiG-21F-13;530000SL;96000;222.16666666666666;13673;3.8;2.26;6;23;25;ussr;fighter;air
 mig-21_smt;MiG-21SMT;580000SL;210000;90.12;13566;3.42;2.32;7;28;28;ussr;fighter;air
@@ -1466,7 +1466,7 @@ ah_64e_britain;AH Mk.2 Apache;1030000SL;400000;114.12;7795;2.02;2.38;7;37-38;37-
 ah_64a_iaf;Peten;1010000SL;390000;102.12;6500;2.33;2.26;6;32;32;israel;helicopter;helicopter
 ah_64d_i_saraph;Saraph;1020000SL;400000;108.12;6756;2.25;2.32;7;36-38;36-38;israel;helicopter;helicopter
 ah_64d_japan;AH-64DJP;1020000SL;400000;108.12;6542;2.5;2.32;7;32;32;japan;helicopter;helicopter
-ah_64d_lightweight_japan;AH-64DJP (AT);9270GL;400000;76.59;3796;3.94;2.32;7;32;32;japan;helicopter;helicopter
+ah_64d_lightweight_japan;AH-64DJP (AT);9270GE;400000;76.59;3796;3.94;2.32;7;32;32;japan;helicopter;helicopter
 ah_64d_netherlands;AH-64D (France);9270GE;400000;76.59;3796;3.94;2.32;7;32;32;france;helicopter;helicopter
 ah_60_iaf;AH-60 (Israel);1020000SL;400000;108.12;6756;2.25;2.32;7;31-36-38;31-36-38;israel;helicopter;helicopter
 mh_60l_dap;MH-60L DAP;1020000SL;400000;108.12;6756;2.25;2.32;7;31;31;usa;helicopter;helicopter
@@ -1582,9 +1582,9 @@ ussr_isu_122;ISU-122;135000SL;20000;14.85;2691;1.51;1.54;3;13;13;ussr;tank_destr
 ussr_isu_122s;ISU-122S;135000SL;20000;14.85;2642;1.5;1.54;3;14;14;ussr;tank_destroyer;tank
 ussr_bt_7_m;BT-7M;6300SL;5900;0.17333333333333334;368;0.24;1.06;1;3;3;ussr;tank;tank
 ussr_bt_7_m_816;BT-7M (USSR);msi_notebookLT;5900;0.17333333333333334;368;0.24;1.06;1;3;3;ussr;tank;tank
-ussr_aero_nkl_26;NKL-26;msi_notebookLT;2900;0.12;122;0.12;1.0;1;0;0;ussr;tank;tank
-ussr_aero_nkl_26_42;NKL-26-42;msi_notebookLT;2900;0.12;122;0.12;1.0;1;0;0;ussr;tank;tank
-sw_aero_mr_vp;MR-VP;msi_notebookLT;2900;0.12;122;0.12;1.0;1;0;0;sweden;tank;tank
+ussr_aero_nkl_26;NKL-26;msi_notebookLT;2900;0.12;122;0.12;1.0;1;0;0;ussr;tank;wheeled_vehicle
+ussr_aero_nkl_26_42;NKL-26-42;msi_notebookLT;2900;0.12;122;0.12;1.0;1;0;0;ussr;tank;wheeled_vehicle
+sw_aero_mr_vp;MR-VP;msi_notebookLT;2900;0.12;122;0.12;1.0;1;0;0;sweden;tank;wheeled_vehicle
 ussr_bt_7_1937;BT-7;700SL;2900;0.12;123;0.12;1.0;1;1;1;ussr;tank;tank
 ussr_bt_7_1937_td;BT-7 TD;msi_notebookLT;4000;0.13;235;0.18;1.0;1;1;1;ussr;tank;tank
 ussr_bt_7a_f32;BT-7A (F-32);summer_2019LT;11000;0.7466666666666667;484;1.14;1.24;2;8;9;ussr;tank;tank
@@ -3098,14 +3098,17 @@ uk_cruiser_danae_class;HMS Danae;55000SL;18000;28.493333333333336;6979;6.0;1.42;
 us_cruiser_juneau_class;USS Juneau;230000SL;36000;175.79666666666665;15274;6.0;1.78;4;14;14;usa;cruiser;ship
 uk_battleship_king_georg_v;HMS King George V;winter_2027LT;260000;227.96333333333334;46672;6.0;2.14;6;21;21;britain;cruiser;ship
 jp_destroyer_akizuki1959;JDS Akizuki;150000SL;46000;60.120000000000005;8958;6.0;1.66;4;13;13;japan;destroyer;ship
-fr_destroyer_jurien_de_la_graviere_class_duchaffault;Duchaffault;16000SL;4500;2.1366666666666667;2435;2.42;1.18;2;10;10;france;destroyer;ship
+fr_destroyer_jurien_de_la_graviere_class_duchaffault;Jurien de la Gravière;16000SL;4500;2.1366666666666667;2435;2.42;1.18;2;10;10;france;destroyer;ship
 us_sub_cachalot;USS Cachalot;70000SL;21000;24.12;5490;5.57;1.48;3;10;10;usa;destroyer;ship
-germ_sub_type_7;U27;70000SL;21000;144.31333333333333;11245;9.12;1.48;3;9;9;germany;destroyer;ship
-germ_sub_type_7b;U45;6090GE;73000;36.089999999999996;3644;12.0;1.78;4;13;13;germany;destroyer;ship
-germ_sub_type_7c_41;U292;150000SL;46000;24.12;8791;6.0;1.66;4;14;14;germany;destroyer;ship
+germ_sub_type_7;U-27;70000SL;21000;144.31333333333333;11245;9.12;1.48;3;9;9;germany;destroyer;ship
+germ_sub_type_7b;U-45;6090GL;73000;36.089999999999996;3644;12.0;1.78;4;13;13;germany;destroyer;ship
+germ_sub_type_9c_40;U-167;280000SL;90000;180.24333333333334;11118;6.0;1.84;5;15;15;germany;destroyer;ship
+germ_sub_type_7c_41;U-292;150000SL;46000;78.12;8791;6.0;1.66;4;14;14;germany;destroyer;ship
 us_sub_porpoise;USS Porpoise;150000SL;46000;78.12;8958;6.0;1.66;4;13;13;usa;destroyer;ship
-us_sub_tang;Type Tang;280000SL;90000;181.13666666666666;11744;6.0;1.84;5;16;16;usa;destroyer;ship
-germ_sub_type_21;Type XXI;280000SL;90000;181.13666666666666;11744;6.0;1.84;5;16;16;germany;destroyer;ship
+us_sub_plunger;USS Plunger;6090GL;73000;36.089999999999996;3600;12.0;1.78;4;14;14;usa;destroyer;ship
+us_sub_dolphin;USS Dolphin;280000SL;90000;180.25;11118;6.0;1.84;5;14;14;usa;destroyer;ship
+us_sub_tang;Type Tang;340000SL;110000;187.53666666666666;12413;6.0;1.9;5;16;16;usa;destroyer;ship
+germ_sub_type_21;Type XXI;340000SL;110000;187.53666666666666;12413;6.0;1.9;5;16;16;germany;destroyer;ship
 ussr_1124_art;Pr.1124 early;22000SL;11000;1.4000000000000001;1346;0.84;1.24;2;4;4;ussr;gun_boat;fast_ship
 ussr_1124_rct;Pr.1124 MLRS;1150GL;14000;14.79;3878;3.4;1.3;2;3;3;ussr;gun_boat;fast_ship
 ussr_1124_ack;Pr.1124 late;47000SL;18000;3.7133333333333334;1712;1.12;1.36;3;4;4;ussr;gun_boat;fast_ship
