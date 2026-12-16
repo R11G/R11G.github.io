@@ -3107,8 +3107,6 @@ germ_sub_type_7c_41;U-292;150000SL;46000;78.12;8791;6.0;1.66;4;14;14;germany;des
 us_sub_porpoise;USS Porpoise;150000SL;46000;78.12;8958;6.0;1.66;4;13;13;usa;destroyer;ship
 us_sub_plunger;USS Plunger;6090GL;73000;36.089999999999996;3600;12.0;1.78;4;14;14;usa;destroyer;ship
 us_sub_dolphin;USS Dolphin;280000SL;90000;180.25;11118;6.0;1.84;5;14;14;usa;destroyer;ship
-us_sub_tang;Type Tang;340000SL;110000;187.53666666666666;12413;6.0;1.9;5;16;16;usa;destroyer;ship
-germ_sub_type_21;Type XXI;340000SL;110000;187.53666666666666;12413;6.0;1.9;5;16;16;germany;destroyer;ship
 ussr_1124_art;Pr.1124 early;22000SL;11000;1.4000000000000001;1346;0.84;1.24;2;4;4;ussr;gun_boat;fast_ship
 ussr_1124_rct;Pr.1124 MLRS;1150GL;14000;14.79;3878;3.4;1.3;2;3;3;ussr;gun_boat;fast_ship
 ussr_1124_ack;Pr.1124 late;47000SL;18000;3.7133333333333334;1712;1.12;1.36;3;4;4;ussr;gun_boat;fast_ship
