@@ -3364,6 +3364,7 @@ asm_val;asm_val;msi_notebookLT;260000;null;null;1.0;2.32;7;29;29;ussr;human;huma
 aksu_74;aksu_74;msi_notebookLT;135000;null;null;1.0;2.08;6;25;25;ussr;human;human
 ak_12;ak_12;msi_notebookLT;400000;null;null;1.0;2.5;8;32;32;ussr;human;human
 pp_19_bizon;pp_19_bizon;msi_notebookLT;135000;null;null;1.0;2.08;6;25;25;ussr;human;human
+ussr_ppk_20_standard;ussr_ppk_20_standard;710000SL;260000;null;null;1.0;2.32;7;29;29;ussr;human;human
 rpk_74m;rpk_74m;msi_notebookLT;260000;null;null;1.0;2.32;7;29;29;ussr;human;human
 ussr_pkp_pecheneg;ussr_pkp_pecheneg;msi_notebookLT;400000;null;null;1.0;2.5;8;32;32;ussr;human;human
 ak_74m;ak_74m;msi_notebookLT;260000;null;null;1.0;2.32;7;29;29;ussr;human;human
@@ -3379,6 +3380,7 @@ fn_scar;fn_scar;msi_notebookLT;260000;null;null;1.0;2.32;7;29;29;usa;human;human
 m4a1;m4a1;msi_notebookLT;190000;null;null;1.0;2.2;6;28;28;usa;human;human
 mac_11;mac_11;msi_notebookLT;260000;null;null;1.0;2.32;7;29;29;usa;human;human
 colt_9_mm_smg;colt_9_mm_smg;msi_notebookLT;160000;null;null;1.0;2.14;6;26;26;usa;human;human
+us_mp5n_standard;us_mp5n_standard;380000SL;135000;null;null;1.0;2.08;6;25;25;usa;human;human
 m110a1_sdmr;m110a1_sdmr;msi_notebookLT;300000;null;null;1.0;2.38;7;31;31;usa;human;human
 m24;m24;msi_notebookLT;190000;null;null;1.0;2.2;6;28;28;usa;human;human
 sig_xm5;sig_xm5;msi_notebookLT;410000;null;null;1.0;2.56;8;34;34;usa;human;human
